@@ -1,4 +1,4 @@
-# RCM —— Photoshop 多层嵌套剪贴
+# RCM —— Photoshop 多层嵌套剪贴 （本脚本制作时使用AI辅助进行，限于笔者没有mac平台环境，无法进行测试，若在使用中出现任何Bug，欢迎反馈）
 
 用**组蒙版**模拟任意深度的递归剪贴：A 限制 B、B 限制 C、C 限制 D……不合并图层，也不修改任何图层样式。
 
@@ -55,10 +55,10 @@ powershell -ExecutionPolicy Bypass -File install\install-windows.ps1
 
 | 命令 | 建议键 |
 |---|---|
-| `1-attach-anchor` 挂锚点 | `F6` |
-| `2-rebuild` 重建 | `F7` |
-| `3-release` 解除 | `Shift+F7` |
-| `4-mark-anchor` 设为锚点 | `F8` |
+| `1-attach-anchor` 挂锚点 | `alt+ctrl+shift+A` |
+| `2-rebuild` 重建 | `alt+ctrl+shift+S` |
+| `3-release` 解除 | ` alt+ctrl+shift+S+F8` |
+| `4-mark-anchor` 设为锚点 | ` 不常用，可不绑` |
 | `5-relations` 关系 | 不常用，可不绑 |
 
 ## 五个命令
