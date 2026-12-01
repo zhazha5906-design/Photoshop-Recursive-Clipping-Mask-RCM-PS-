@@ -36,8 +36,8 @@ A 红椭圆（1 级）
 
 | 平台 | 路径 |
 |---|---|
-| Windows | `C:\Program Files\Adobe\Adobe Photoshop 20XX\Presets\Scripts\RCM\` |
-| macOS | `/Applications/Adobe Photoshop 20XX/Presets/Scripts/RCM/` |
+| Windows | `C:\Program Files\Adobe\Adobe Photoshop 20XX\Presets\Scripts\` |
+| macOS | `/Applications/Adobe Photoshop 20XX/Presets/Scripts/` |
 
 复制后重启 Photoshop，即可在 **文件 > 脚本 > RCM** 里看到。
 
